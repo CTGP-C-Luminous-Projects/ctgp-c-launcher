@@ -402,8 +402,8 @@ struct rrc_result rrc_riivo_patch_loader_parse(struct rrc_settingsfile *settings
     mxml_index_t *options_index = mxmlIndexNew(xml_top, "option", NULL);
 
     TRY(rrc_patch_loader_append_patches_for_option(xml_top, options_index, "My Stuff", settings->my_stuff, active_patches, &active_patches_count));
-    // Just always enable the pack, there is no setting for this.
-    TRY(rrc_patch_loader_append_patches_for_option(xml_top, options_index, "Pack", RRC_SETTINGSFILE_PACK_ENABLED_VALUE, active_patches, &active_patches_count));
+    // Always enable the pack: choice 1 ("On") of the XML's "Luminous Redux" option.
+    TRY(rrc_patch_loader_append_patches_for_option(xml_top, options_index, "Luminous Redux", RRC_SETTINGSFILE_PACK_ENABLED_VALUE, active_patches, &active_patches_count));
 
     // NOTE: Separate Savegame is implemented manually rather than using the xml.
 

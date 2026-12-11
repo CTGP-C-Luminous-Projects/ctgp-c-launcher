@@ -92,7 +92,17 @@ static struct rrc_result xml_find_option_choices(mxml_node_t *node, mxml_node_t 
     mxml_node_t *option_node = mxmlFindElement(node, top, "option", "name", name, MXML_DESCEND);
     if (option_node == NULL)
     {
-        return rrc_result_create_error_corrupted_rr_xml("missing option in xml");
+        // The pack XML may omit an option: offer only "Disabled", except Separate Savegame, which the launcher implements itself.
+        const char **out = malloc(sizeof(char *) * 2);
+        out[0] = "Disabled";
+        out[1] = "Enabled";
+        *result_choice = out;
+        *result_choice_count = strcmp(name, "Seperate Savegame") == 0 ? 2 : 1;
+        if (*saved_value >= *result_choice_count)
+        {
+            *saved_value = RRC_SETTINGSFILE_DEFAULT;
+        }
+        return rrc_result_success;
     }
 
     mxml_index_t *index = mxmlIndexNew(option_node, "choice", "name");
