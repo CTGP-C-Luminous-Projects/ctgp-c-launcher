@@ -24,8 +24,8 @@
 #   define RRC_RETRO_REWIND_BASE_DIR "RRBeta"
 #   define RRC_RETRO_REWIND_CHANNEL_DIR "RetroRewindChannelBeta"
 #else
-#   define RRC_RETRO_REWIND_BASE_DIR "RetroRewind6" 
-#   define RRC_RETRO_REWIND_CHANNEL_DIR "RetroRewindChannel"
+#   define RRC_RETRO_REWIND_BASE_DIR "LuminousReduxBETA"
+#   define RRC_RETRO_REWIND_CHANNEL_DIR "LuminousChannel"
 #endif
 
 #endif

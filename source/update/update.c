@@ -579,6 +579,11 @@ struct rrc_result rrc_update_do_updates_with_state(struct rrc_update_state *stat
 
 struct rrc_result rrc_update_do_updates(void *xfb, int *count, bool *updates_installed)
 {
+    // shortcut: the update server is Retro Rewind's and would overwrite the pack; re-enable once Luminous has its own server.
+    *count = 0;
+    *updates_installed = false;
+    return rrc_result_success;
+
     rrc_con_clear(true);
 
     rrc_con_update("Prepare Network", 0);

@@ -22,7 +22,7 @@
 
 // Do not use the channel base dir constant here, as the game is unaware of this.
 // It will always write into the "main" folder. Since it's an ephemeral file, it doesn't really matter.
-#define RRC_LAUNCHED_FROM_RR_FILE_PATH "/RetroRewindChannel/.lfrr"
+#define RRC_LAUNCHED_FROM_RR_FILE_PATH "/LuminousChannel/.lfrr"
 
 bool rrc_launched_from_rr();
 

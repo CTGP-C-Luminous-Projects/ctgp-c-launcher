@@ -132,9 +132,9 @@ debug: $(BUILD) debug-package
 
 debug-package:
 	# Move files to a debug staging directory instead of the release directory
-	mkdir -p $(BUILD)/debug/RetroRewindChannel
+	mkdir -p $(BUILD)/debug/LuminousChannel
 	mkdir -p $(BUILD)/debug/apps/RetroRewind
-	cp runtime-ext/runtime-ext-* $(BUILD)/debug/RetroRewindChannel
+	cp runtime-ext/runtime-ext-* $(BUILD)/debug/LuminousChannel
 	cp $(OUTPUT).dol $(BUILD)/debug/apps/RetroRewind/boot.dol
 
 beta: EXTRA_CFLAGS := -DRRC_BETA=1
@@ -158,9 +158,9 @@ run:
 
 release: $(BUILD)
 	# Move files to correct places
-	mkdir -p $(RELEASE)/RetroRewindChannel
+	mkdir -p $(RELEASE)/LuminousChannel
 	mkdir -p $(RELEASE)/apps/RetroRewind
-	cp runtime-ext/runtime-ext-* $(RELEASE)/RetroRewindChannel 
+	cp runtime-ext/runtime-ext-* $(RELEASE)/LuminousChannel 
 	cp $(OUTPUT).dol $(RELEASE)/apps/RetroRewind/boot.dol
 	cp assets/THIRD_PARTY_NOTICES.txt $(RELEASE)/THIRD_PARTY_NOTICES.txt
 
