@@ -4,7 +4,7 @@ labels: ["bug"]
 body:
 - type: "markdown"
   attributes:
-    value: "This form is to report bugs.\nNon-technical users can report bugs on the [Retro Rewind Discord Server](https://discord.gg/RetroRewind) in the bug-report channel aswell."
+    value: "This form is to report bugs."
 - type: "markdown"
   attributes:
     value: "### Reporting guidelines\n- Please only report bugs, that you were able to confirm are actually present.\n  - Examples for this are: Confirming it yourself ingame, receiving video/picture evidence etc.\n- Don't use this form for feature suggestions.\n  - Exceptions are when certain user experiences are so misleading, that they negatively affect most of RRs observable player base.\nBug reports not following these guidelines may be closed without explanation."

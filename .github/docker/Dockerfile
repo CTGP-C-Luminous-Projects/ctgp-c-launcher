@@ -1,4 +1,4 @@
-# Dockerfile for the bare environment RR needs (dkp tools & necessary libraries installed into /opt). Used in CI
+# Dockerfile for the bare environment the launcher needs (dkp tools & necessary libraries installed into /opt). Used in CI
 
 FROM devkitpro/devkitppc:20251231
 

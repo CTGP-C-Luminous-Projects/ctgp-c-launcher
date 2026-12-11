@@ -29,7 +29,7 @@
 /* 
     Run the post-crash handler.
     Prompts the user about the crash and asks them if they want to upload
-    RetroRewind6/Crash.pul to the servers (if any such file exists).
+    LuminousReduxBETA/Crash.pul to the servers (if any such file exists).
     Then clears the flag and returns.
 */
 void rrc_crash_handle(void *xfb, struct rrc_settingsfile *settings);

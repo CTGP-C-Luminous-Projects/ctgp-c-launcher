@@ -29,7 +29,7 @@
 void rrc_crash_handle(void *xfb, struct rrc_settingsfile *settings)
 {
     char *lines[] = {
-        "- - - Retro Rewind crashed! - - -",
+        "- - - Luminous Redux crashed! - - -",
         "---------------------------------",
         "This could have been caused by faulty My Stuff",
         "files, online cheaters, a bug in the pack,",
@@ -42,7 +42,7 @@ void rrc_crash_handle(void *xfb, struct rrc_settingsfile *settings)
     if (my_stuff_enabled)
     {
         char *lines2[] = {
-            "- - - Retro Rewind crashed! - - -",
+            "- - - Luminous Redux crashed! - - -",
             "---------------------------------",
             "It appears that you have My Stuff enabled.",
             "Before reporting the crash, please try disabling it",
@@ -53,19 +53,16 @@ void rrc_crash_handle(void *xfb, struct rrc_settingsfile *settings)
     else
     {
         char *lines2[] = {
-            "- - - Retro Rewind crashed! - - -",
+            "- - - Luminous Redux crashed! - - -",
             "---------------------------------",
             "If the crash is consistent, try reinstalling",
-            "Retro Rewind. Make sure to precisely follow the",
-            "instructions found on https://rwfc.net/downloads,",
-            "and do not manually delete any files.",
+            "Luminous Redux and do not manually delete any files.",
             "",
-            "A crash file was written to sd:/" RRC_RETRO_REWIND_BASE_DIR "/Crash.pul.",
+            "A crash file was written to sd:/" RRC_PACK_DIR "/Crash.pul.",
             "If you continue to experience issues, please report it",
-            "along with this file to our Discord server:",
-            "https://discord.gg/retrorewind",
+            "along with this file.",
         };
-        rrc_prompt_1_option(xfb, lines2, 11, "OK");
+        rrc_prompt_1_option(xfb, lines2, 8, "OK");
     }
 }
 

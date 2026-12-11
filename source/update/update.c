@@ -38,7 +38,7 @@
 #include "../versionutils.h"
 #include "../sd.h"
 
-#define _RRC_UPDATE_ZIP_NAME "rr.update.zip"
+#define _RRC_UPDATE_ZIP_NAME "luminous.update.zip"
 
 struct rrc_result rrc_update_get_current_version(struct rrc_version *version)
 {
@@ -579,7 +579,7 @@ struct rrc_result rrc_update_do_updates_with_state(struct rrc_update_state *stat
 
 struct rrc_result rrc_update_do_updates(void *xfb, int *count, bool *updates_installed)
 {
-    // shortcut: the update server is Retro Rewind's and would overwrite the pack; re-enable once Luminous has its own server.
+    // shortcut: no update server yet (URLs in versionsfile.c are empty); re-enable once Luminous has one.
     *count = 0;
     *updates_installed = false;
     return rrc_result_success;

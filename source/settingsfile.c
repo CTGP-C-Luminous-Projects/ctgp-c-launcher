@@ -45,7 +45,7 @@
 #include "settingsfile.h"
 #include "util.h"
 
-#define RRC_SETTINGSFILE_PATH "/" RRC_RETRO_REWIND_BASE_DIR "/.settings"
+#define RRC_SETTINGSFILE_PATH "/" RRC_PACK_DIR "/.settings"
 #define RRC_SETTINGSFILE_MY_STUFF_KEY "My Stuff"
 #define RRC_SETTINGSFILE_SAVEGAME_KEY "Separate savegame"
 #define RRC_SETTINGSFILE_AUTOUPDATE_KEY "Auto update"

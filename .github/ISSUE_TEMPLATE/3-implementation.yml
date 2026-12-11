@@ -7,7 +7,7 @@ body:
     value: "This form is intended for developers to track an implementation of a feature."
 - type: "markdown"
   attributes:
-    value: "### Implementation guidelines\n- Test features, that you're implementing.\n  - Large feature implementations should be tested by a broader part of the team or the Retro Rewind Testers.\n- Credit co-authors and address contributors for the feature, that you're implementing."
+    value: "### Implementation guidelines\n- Test features, that you're implementing.\n  - Large feature implementations should be tested by a broader part of the team or the Luminous Redux testers.\n- Credit co-authors and address contributors for the feature, that you're implementing."
 - type: "textarea"
   attributes:
     label: "Version"

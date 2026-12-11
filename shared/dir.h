@@ -20,12 +20,8 @@
 #ifndef RRC_DIR_H
 #define RRC_DIR_H
 
-#if defined(RRC_BETA) && RRC_BETA >= 1
-#   define RRC_RETRO_REWIND_BASE_DIR "RRBeta"
-#   define RRC_RETRO_REWIND_CHANNEL_DIR "RetroRewindChannelBeta"
-#else
-#   define RRC_RETRO_REWIND_BASE_DIR "LuminousReduxBETA"
-#   define RRC_RETRO_REWIND_CHANNEL_DIR "LuminousChannel"
-#endif
+// Beta builds use the same folders: Pulsar hardcodes /LuminousChannel.
+#define RRC_PACK_DIR "LuminousReduxBETA"
+#define RRC_CHANNEL_DIR "LuminousChannel"
 
 #endif

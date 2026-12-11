@@ -1,10 +1,11 @@
-The Retro Rewind Channel makes use of various third-party code and libraries.
+The Luminous Redux Channel makes use of various third-party code and libraries.
 The copyright information and license text of these libraries are provided in this file.
 
 We take attribution and fair licensing of open source seriously.
-If you think a notice is missing from this file, please raise an issue at https://github.com/Retro-Rewind-Team/rr-launcher.
+If you think a notice is missing from this file, please raise an issue at https://github.com/CTGP-C-Luminous-Projects/ctgp-c-launcher.
 
-The Retro Rewind Channel is Copyright (C) 2025, 2026 Retro Rewind Team
+The Luminous Redux Channel is based on the Retro Rewind Channel,
+Copyright (C) 2025, 2026 Retro Rewind Team
 
 ========================================================================================
 

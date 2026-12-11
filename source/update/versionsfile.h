@@ -43,7 +43,7 @@ int rrc_versionsfile_split_by(char *in, char by, char ***out, int *amt);
 void rrc_versionsfile_free_split(char **array, int count);
 
 /*
-    Get version information from Retro Rewind servers.
+    Get version information from the update server.
     On success, return code is 0 and `result' is populated with a NULL-terminated string.
     On failure, return code is negative CURL return code and `result' is NULL.
 */

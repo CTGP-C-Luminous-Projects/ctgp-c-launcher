@@ -1,12 +1,12 @@
-# Retro Rewind Launcher
+# Luminous Redux Launcher
 
 ![Sample](./assets/sample.png "Sample")
 
-This is an experimental channel for Wii, Wii U and Dolphin to launch and manage the Retro Rewind Mario Kart Wii distribution. \
+This is an experimental channel for Wii, Wii U and Dolphin to launch the Luminous Redux Mario Kart Wii distribution. It is based on the Retro Rewind launcher. \
 The channel aims to provide three main features:
 
-- Stable and performant patching and loading of Retro Rewind.
-- Functionality to update Retro Rewind, and (optionally) automatically check for updates.
+- Stable and performant patching and loading of Luminous Redux.
+- Functionality to update the pack (currently disabled: no Luminous update server yet).
 - Provide basic configuration including language and "My Stuff" (for custom assets).
 
 The channel makes use of a simple text-based interface enclosed in a decorative banner.
@@ -38,8 +38,8 @@ In order to build this project, you need:
 - [DevkitPro](https://devkitpro.org/wiki/Getting_Started), specifically all packages in the `wii-dev`, `ppc-dev` and `ppc-mxml` groups.
 - Additional libraries: libcurl (the `install-libs.sh` script can install them for you)
 
-This project uses a `Makefile` for building the project: running `make` in the root directory will build the project and produce a `RR-Launcher.dol` file (the main DOL that starts the channel),
-as well as `runtime-ext/runtime-ext-*.dol` files, where \* is all supported region codes. This file is loaded before the game and contains patched DVD functions to load RR code from the SD card.
+This project uses a `Makefile` for building the project: running `make` in the root directory will build the project and produce the launcher `.dol` file (the main DOL that starts the channel),
+as well as `runtime-ext/runtime-ext-*.dol` files, where \* is all supported region codes. This file is loaded before the game and contains patched DVD functions to load the pack code from the SD card.
 
 ### Contributing
 

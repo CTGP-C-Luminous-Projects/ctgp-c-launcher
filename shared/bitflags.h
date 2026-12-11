@@ -25,7 +25,7 @@
     but the game cannot set anything to pass back to the channel.
 
     This is because the routine that loads the channel causes all unused memory to be zeroed.
-    Therefore, for things like crashed or loaded from RR, we cannot use these flags
+    Therefore, for things like crashed or loaded from the game, we cannot use these flags
     and instead must pass these values around as ephemeral files that the channel checks for
     and then deletes once read.
 */

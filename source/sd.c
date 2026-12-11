@@ -47,9 +47,9 @@ struct rrc_result rrc_sd_init()
         return rrc_result_create_error_sdcard(EIO, "Failed to set SD card root");
     }
 
-    if (!rrc_sd_folder_exists("/" RRC_RETRO_REWIND_CHANNEL_DIR))
+    if (!rrc_sd_folder_exists("/" RRC_CHANNEL_DIR))
     {
-        return rrc_result_create_error_sdcard(EIO, "sd:/" RRC_RETRO_REWIND_CHANNEL_DIR " was not found.");
+        return rrc_result_create_error_sdcard(EIO, "sd:/" RRC_CHANNEL_DIR " was not found.");
     }
 
     FILE *file = fopen(RRC_SD_TEST_FILE, "w+");

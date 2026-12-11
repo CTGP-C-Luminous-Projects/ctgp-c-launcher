@@ -25,7 +25,7 @@
 #include "../versionutils.h"
 
 #define RRC_UPDATE_LARGE_THRESHOLD (long)(1000 * 1000 * 100) /* 100MB */
-#define RRC_VERSIONFILE "/" RRC_RETRO_REWIND_BASE_DIR "/version.txt"
+#define RRC_VERSIONFILE "/" RRC_PACK_DIR "/version.txt"
 
 /* Holds all info related to an update or sequence of updates */
 struct rrc_update_state
@@ -62,7 +62,7 @@ struct rrc_result rrc_update_get_current_version(struct rrc_version *version);
 struct rrc_result rrc_update_set_current_version(struct rrc_version *version);
 
 /*
-    Downloads a Retro Rewind ZIP. Uses the console to display progress.
+    Downloads an update ZIP. Uses the console to display progress.
     Stores on SD in the file given by `filename'.
 */
 struct rrc_result rrc_update_download_zip(char *url, char *filename, int current_zip, int max_zips);

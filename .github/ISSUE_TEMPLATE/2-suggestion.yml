@@ -4,10 +4,10 @@ labels: ["feature", "discussion"]
 body:
 - type: "markdown"
   attributes:
-    value: "This form is to suggest features.\nNon-technical users can suggest features on the [Retro Rewind Discord Server](https://discord.gg/RetroRewind) in the rr-channel-beta-support channel aswell."
+    value: "This form is to suggest features."
 - type: "markdown"
   attributes:
-    value: "### Suggestion guidelines\n- Try to only suggest features, that you expect a significant number of the broad Retro Rewind player base to adopt.\n  - If the feature would be one only used by a niche group of players, try to think bigger. Consider thinking a few steps ahead to make the feature useful for the broad Retro Rewind player base."
+    value: "### Suggestion guidelines\n- Try to only suggest features, that you expect a significant number of the broad Luminous Redux player base to adopt.\n  - If the feature would be one only used by a niche group of players, try to think bigger. Consider thinking a few steps ahead to make the feature useful for the broad Luminous Redux player base."
 - type: "textarea"
   attributes:
     label: "Version"
@@ -24,6 +24,6 @@ body:
 - type: "textarea"
   attributes:
     label: "Pitch"
-    description: "What makes this feature stand out and be useful for the broad Retro Rewind player base?"
+    description: "What makes this feature stand out and be useful for the broad Luminous Redux player base?"
   validations:
     required: true

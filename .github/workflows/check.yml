@@ -28,15 +28,15 @@ jobs:
             --builder builder \
             --cache-from=type=local,src=/tmp/.buildx-cache \
             --cache-to=type=local,dest=/tmp/.buildx-cache \
-            -t retrorewind --load
+            -t luminous --load
 
       - name: Compile project
         run: |
-          docker run --rm -i -d -v $(pwd)/:/rr -w /rr --name retrorewind-ci retrorewind bash
-          docker exec retrorewind-ci make clean
-          docker exec retrorewind-ci make
-          docker exec retrorewind-ci make release
-          docker stop retrorewind-ci
+          docker run --rm -i -d -v $(pwd)/:/src -w /src --name luminous-ci luminous bash
+          docker exec luminous-ci make clean
+          docker exec luminous-ci make
+          docker exec luminous-ci make release
+          docker stop luminous-ci
 
       - name: Upload channel files
         uses: actions/upload-artifact@v4

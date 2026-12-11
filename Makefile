@@ -133,9 +133,9 @@ debug: $(BUILD) debug-package
 debug-package:
 	# Move files to a debug staging directory instead of the release directory
 	mkdir -p $(BUILD)/debug/LuminousChannel
-	mkdir -p $(BUILD)/debug/apps/RetroRewind
+	mkdir -p $(BUILD)/debug/apps/LuminousChannel
 	cp runtime-ext/runtime-ext-* $(BUILD)/debug/LuminousChannel
-	cp $(OUTPUT).dol $(BUILD)/debug/apps/RetroRewind/boot.dol
+	cp $(OUTPUT).dol $(BUILD)/debug/apps/LuminousChannel/boot.dol
 
 beta: EXTRA_CFLAGS := -DRRC_BETA=1
 beta: export EXTRA_CFLAGS := -DRRC_BETA=1
@@ -143,10 +143,10 @@ beta: $(BUILD) beta-package
 
 beta-package:
 	# Move files to a beta staging directory instead of the release directory
-	mkdir -p $(BUILD)/beta/RetroRewindChannelBeta
-	mkdir -p $(BUILD)/beta/apps/RetroRewindBeta
-	cp runtime-ext/runtime-ext-* $(BUILD)/beta/RetroRewindChannelBeta
-	cp $(OUTPUT).dol $(BUILD)/beta/apps/RetroRewindBeta/boot.dol
+	mkdir -p $(BUILD)/beta/LuminousChannel
+	mkdir -p $(BUILD)/beta/apps/LuminousChannelBeta
+	cp runtime-ext/runtime-ext-* $(BUILD)/beta/LuminousChannel
+	cp $(OUTPUT).dol $(BUILD)/beta/apps/LuminousChannelBeta/boot.dol
 
 clean:
 	@echo clean ...
@@ -159,9 +159,9 @@ run:
 release: $(BUILD)
 	# Move files to correct places
 	mkdir -p $(RELEASE)/LuminousChannel
-	mkdir -p $(RELEASE)/apps/RetroRewind
+	mkdir -p $(RELEASE)/apps/LuminousChannel
 	cp runtime-ext/runtime-ext-* $(RELEASE)/LuminousChannel 
-	cp $(OUTPUT).dol $(RELEASE)/apps/RetroRewind/boot.dol
+	cp $(OUTPUT).dol $(RELEASE)/apps/LuminousChannel/boot.dol
 	cp assets/THIRD_PARTY_NOTICES.txt $(RELEASE)/THIRD_PARTY_NOTICES.txt
 
 #---------------------------------------------------------------------------------
