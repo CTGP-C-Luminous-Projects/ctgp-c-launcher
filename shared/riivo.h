@@ -23,7 +23,7 @@
 #include <dir.h>
 #include "types.h"
 
-#define RRC_RIIVO_XML_PATH "/riivolution/" RRC_PACK_DIR ".xml"
+#define RRC_RIIVO_XML_PATH "/riivolution/LuminousReduxBETA.xml"
 
 struct rrc_riivo_sd_file
 {

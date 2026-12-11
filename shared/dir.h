@@ -21,7 +21,7 @@
 #define RRC_DIR_H
 
 // Beta builds use the same folders: Pulsar hardcodes /LuminousChannel.
-#define RRC_PACK_DIR "LuminousReduxBETA"
+#define RRC_PACK_DIR "LumReduxBETA"
 #define RRC_CHANNEL_DIR "LuminousChannel"
 
 #endif
